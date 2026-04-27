@@ -1,0 +1,12 @@
+{
+  "name": "THE HAND THAT FEEDS",
+  "description": "The hand that feeds is a triptych trespassing borders between greed and envy. Because two hands won't be enough to hold a bowl, but they feed the mugger and designed the hunger.",
+  "image": "ipfs://bafybeicgnvfkvzpovdrxy27yxml5hs474srqqueytolxg6ozg7w2bnaade/THTF-COLLAGE-dark-demo.jpg",
+  "external_url": "https://sergio.me",
+  "attributes": [
+    { "trait_type": "Type", "value": "Triptych" },
+    { "trait_type": "Panel 1", "value": "ipfs://bafybeicgnvfkvzpovdrxy27yxml5hs474srqqueytolxg6ozg7w2bnaade/THTF-1-demo.jpg" },
+    { "trait_type": "Panel 2", "value": "ipfs://bafybeicgnvfkvzpovdrxy27yxml5hs474srqqueytolxg6ozg7w2bnaade/THTF-2-demo.jpg" },
+    { "trait_type": "Panel 3", "value": "ipfs://bafybeicgnvfkvzpovdrxy27yxml5hs474srqqueytolxg6ozg7w2bnaade/THTF-3-demo.jpg" }
+  ]
+}

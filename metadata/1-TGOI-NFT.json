@@ -1,0 +1,12 @@
+{
+  "name": "THE GATES OF INNOCENCE",
+  "description": "The gates of innocence is a dark triptych spreading something black. The disease is in the cure and a happy clown helped it spread, the kind of goo that stains through.",
+  "image": "ipfs://bafybeid2znnvu6nla4dpdtignhpeerwpyhxnbvhrexokxiwzqnyldjlk4a/TGOI-COLLAGE-dark-demo.jpg",
+  "external_url": "https://sergio.me",
+  "attributes": [
+    { "trait_type": "Type", "value": "Triptych" },
+    { "trait_type": "Panel 1", "value": "ipfs://bafybeid2znnvu6nla4dpdtignhpeerwpyhxnbvhrexokxiwzqnyldjlk4a/TGOI-1-demo.jpg" },
+    { "trait_type": "Panel 2", "value": "ipfs://bafybeid2znnvu6nla4dpdtignhpeerwpyhxnbvhrexokxiwzqnyldjlk4a/TGOI-2-demo.jpg" },
+    { "trait_type": "Panel 3", "value": "ipfs://bafybeid2znnvu6nla4dpdtignhpeerwpyhxnbvhrexokxiwzqnyldjlk4a/TGOI-3-demo.jpg" }
+  ]
+}
